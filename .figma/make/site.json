@@ -1,0 +1,10 @@
+{
+  "description": "Explore Adiyarapu Durga’s developer portfolio, showcasing software projects, technical skills, education, and achievements for recruiters and collaborators.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

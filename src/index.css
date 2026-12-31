@@ -1,0 +1,84 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
+@import 'tailwindcss';
+
+@theme inline {
+  --font-sans: Inter, sans-serif;
+  --font-display: 'Space Grotesk', Inter, sans-serif;
+  --font-mono: 'IBM Plex Mono', monospace;
+  --color-canvas: var(--canvas);
+  --color-panel: var(--panel);
+  --color-soft: var(--soft);
+  --color-line: var(--line);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-cyan: var(--cyan);
+  --color-winner: var(--winner);
+  --color-error: var(--error);
+}
+
+@keyframes blink { 50% { opacity: 0; } }
+
+@layer base {
+  :root {
+    background: #100d19;
+    color-scheme: dark;
+    --canvas: #100d19;
+    --panel: #1b1429;
+    --soft: #161021;
+    --line: #392c4d;
+    --ink: #faf5ff;
+    --muted: #c0b5d0;
+    --accent: #c7aaff;
+    --cyan: #93f1ca;
+    --name-mid: #b6bcff;
+    --hero-halo: #472579c4;
+    --grid: #b194dd18;
+    --glint: #d9b5ff20;
+    --depth: #0a0611;
+    --winner: #f5cf78;
+    --winner-glow: #7f580839;
+    --error: #ffb1b7;
+  }
+  [data-theme='light'] {
+    color-scheme: light;
+    --canvas: #faf6fd;
+    --panel: #ffffff;
+    --soft: #f1e9f8;
+    --line: #cdbbdc;
+    --ink: #20152e;
+    --muted: #514461;
+    --accent: #6333a2;
+    --cyan: #15654e;
+    --name-mid: #494398;
+    --hero-halo: #e2ccf7;
+    --grid: #7252981c;
+    --glint: #ffffffa8;
+    --depth: #b7a2ca;
+    --winner: #795009;
+    --winner-glow: #f8e9bd;
+    --error: #a5243b;
+  }
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    scroll-behavior: smooth;
+    scroll-padding-top: 88px;
+  }
+
+  :where(a, button, input, select, textarea, summary, [role='button'], [role='tab']):focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      scroll-behavior: auto !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
